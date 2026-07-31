@@ -5,7 +5,6 @@
 ## 👩‍💻 About Me
 I am an enthusiastic ECE Graduate with a strong interest in embedded systems, software roles and problem-solving. I enjoy building real-world projects and continuously learning new technologies. I am looking for opportunities where I can contribute, grow my technical skills, and make a meaningful impact.
 
-- 🌱 Currently improving my skills in C, PYTHON, EMBEDDED SYSTEMS.
 - 📚 Always learning new technologies and improving my programming skills.
 
 ## 🚀 Skills
